@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ЦГБ №7 — Центральная городская больница №7</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="wrap head">
+<a class="brandbox" href="index.html"><span class="mark">✚<b>7</b></span><span class="brand">ЦЕНТРАЛЬНАЯ ГОРОДСКАЯ БОЛЬНИЦА №7<small>ТАГАНСКИЙ ФЕДЕРАЛЬНЫЙ ОКРУГ</small></span></a>
+<button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">Меню ☰</button>
+<nav>
+<a href="https://forum.rmrp.ru/threads/vnutrennij-ustav.322144/" target="_blank" rel="noopener">Внутренний устав</a>
+<a href="https://forum.rmrp.ru/threads/prajs-list.334604/" target="_blank" rel="noopener">Прайс-лист</a>
+<a href="#senior">Старший состав</a>
+<a href="https://forum.rmrp.ru/threads/informacija-ob-organizacii.321850/" target="_blank" rel="noopener">Об отделах</a>
+<a href="https://forum.rmrp.ru/pages/7_invite_cch7/" target="_blank" rel="noopener">Электронная заявка</a>
+</nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="eyebrow">Официальный информационный портал</div><h1>Центральная городская<br>больница №7</h1><p>Информация о структуре учреждения, подразделениях, кадровой деятельности и официальных публикациях.</p><a class="btn" href="#news">Последние новости</a></div></section>
+<section class="section" id="news"><div class="wrap">
+<div class="section-head"><div><div class="kicker">Пресс-служба</div><h2>Новости и объявления</h2></div><span class="sub">Официальные публикации учреждения</span></div>
+<div id="newsGrid" class="news-grid"><div class="empty">Новости загружаются…</div></div>
+</div></section>
+<section class="section white" id="departments"><div class="wrap"><div class="kicker">Организационная структура</div><h2>Подразделения больницы</h2><p class="sub">Основные направления деятельности учреждения</p>
+<div class="grid">
+<article class="card"><div class="num">01 / МЕДИЦИНА</div><h3>БСМП</h3><p>Бригады скорой медицинской помощи и экстренное реагирование.</p></article>
+<article class="card"><div class="num">02 / КАДРЫ</div><h3>Отдел кадров</h3><p>Подбор персонала и кадровое сопровождение.</p></article>
+<article class="card"><div class="num">03 / МЕДИЦИНА</div><h3>ОМК</h3><p>Медицинские комиссии и профильные освидетельствования.</p></article>
+<article class="card"><div class="num">04 / ОБУЧЕНИЕ</div><h3>Интернатура</h3><p>Подготовка и профессиональное развитие сотрудников.</p></article>
+<article class="card"><div class="num">05 / УПРАВЛЕНИЕ</div><h3>Администрация</h3><p>Организация работы учреждения.</p></article>
+<article class="card"><div class="num">06 / КОНТРОЛЬ</div><h3>Отдел квалификации</h3><p>Квалификационные процедуры и требования.</p></article>
+</div></div></section>
+<section class="section" id="links"><div class="wrap"><div class="kicker">Документы и сервисы</div><h2>Полезные разделы</h2><div class="grid">
+<article class="card"><h3>Внутренний устав</h3><p>Правила и внутренний порядок деятельности.</p><a class="textlink" href="https://forum.rmrp.ru/threads/vnutrennij-ustav.322144/" target="_blank">Открыть ↗</a></article>
+<article class="card"><h3>Прайс-лист</h3><p>Перечень услуг и расценок.</p><a class="textlink" href="https://forum.rmrp.ru/threads/prajs-list.334604/" target="_blank">Открыть ↗</a></article>
+<article class="card"><h3>Об отделах</h3><p>Структура и направления работы.</p><a class="textlink" href="https://forum.rmrp.ru/threads/informacija-ob-organizacii.321850/" target="_blank">Открыть ↗</a></article>
+<article class="card"><h3>Электронная заявка</h3><p>Подача заявления для вступления в ЦГБ №7.</p><a class="textlink" href="https://forum.rmrp.ru/pages/7_invite_cch7/" target="_blank">Подать заявку ↗</a></article>
+<article class="card" id="senior"><h3>Старший состав</h3><p>Сведения о руководстве и начальниках подразделений.</p><span class="muted">Ссылка будет добавлена позже.</span></article>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><div><b>ЦГБ №7</b><small>Центральная городская больница №7</small></div><a href="admin.html" class="admin-link">Вход для редактора</a></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="news.js"></script>
+</body></html>
